@@ -2,22 +2,85 @@
 layout: default
 ---
 
-<div class="home">
+<section class="home-hero">
+  <p class="hero-eyebrow">Independent Research &amp; Essays · 2015–{{ site.time | date: "%Y" }}</p>
+  <h1 class="hero-title">AI research, quantitative investing, and systems thinking.</h1>
+  <p class="hero-lead">
+    I'm <strong>Leonidas Tam, PhD</strong> — Co-founder of
+    <a href="{{ site.amicus_url }}" target="_blank" rel="noopener noreferrer">Amicus AI Advisors</a>,
+    former Senior Research Scientist at NVIDIA, and author of
+    <a href="{{ site.book_url }}" target="_blank" rel="noopener noreferrer"><em>{{ site.book_title }}</em></a>.
+    Here I publish plain-English reviews of frontier AI papers (with NotebookLM audio overviews and transcripts) alongside essays on markets and engineering.
+  </p>
+  <div class="hero-actions">
+    <a class="btn-primary" href="{{ '/podcast/' | relative_url }}">Listen to AI Paper Reviews</a>
+    <a class="btn-secondary" href="{{ site.calendly_url }}" target="_blank" rel="noopener noreferrer">Book Strategy Session</a>
+    <a class="btn-ghost" href="{{ '/feed.xml' | relative_url }}">RSS</a>
+  </div>
+</section>
 
-  <h1 class="page-heading">Posts</h1>
+{% include subscribe-box.html id="home" %}
 
-  <ul class="post-list">
+<section class="archive-section" aria-label="Writing archive">
+  <div class="archive-controls">
+    <div class="filter-tabs" role="group" aria-label="Filter posts by series">
+      <button class="filter-tab is-active" type="button" data-series="all" aria-pressed="true">All</button>
+      <button class="filter-tab" type="button" data-series="paper-reviews" aria-pressed="false">AI Paper Reviews</button>
+      <button class="filter-tab" type="button" data-series="ai-investing" aria-pressed="false">AI &amp; Investing</button>
+      <button class="filter-tab" type="button" data-series="essays" aria-pressed="false">Essays &amp; Strategy</button>
+      <button class="filter-tab" type="button" data-series="deep-learning" aria-pressed="false">Early Deep Learning</button>
+    </div>
+
+    <div class="archive-search-wrap">
+      <label class="sr-only" for="archive-search">Search posts</label>
+      <input id="archive-search" class="archive-search" type="search" placeholder="Search {{ site.posts | size }} posts…" autocomplete="off">
+      <span id="archive-count" class="archive-count">{{ site.posts | size }} posts</span>
+    </div>
+  </div>
+
+  <ul class="archive-list" id="post-archive">
     {% for post in site.posts %}
-      <li>
-        <span class="post-meta">{{ post.date | date: "%b %-d, %Y" }}</span>
+      {% assign series_slug = post.series %}
+      {% unless series_slug %}
+        {% assign yr = post.date | date: "%Y" | plus: 0 %}
+        {% if yr <= 2020 %}
+          {% assign series_slug = "deep-learning" %}
+        {% elsif post.url contains "meditate" or post.url contains "rumsfeld" or post.url contains "ntuspeech" or post.url contains "nvmd" %}
+          {% assign series_slug = "essays" %}
+        {% else %}
+          {% assign series_slug = "ai-investing" %}
+        {% endif %}
+      {% endunless %}
 
-        <h2>
-          <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
+      {% case series_slug %}
+        {% when "paper-reviews" %}{% assign series_label = "AI Paper Reviews" %}
+        {% when "ai-investing" %}{% assign series_label = "AI & Investing" %}
+        {% when "essays" %}{% assign series_label = "Essays & Strategy" %}
+        {% when "deep-learning" %}{% assign series_label = "Early Deep Learning" %}
+        {% else %}{% assign series_label = "Writing" %}
+      {% endcase %}
+
+      {% assign preview = post.subtitle | default: post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 185 %}
+      {% assign search_blob = post.title | append: " " | append: preview | append: " " | append: post.paper_title | append: " " | append: series_label | downcase %}
+
+      <li class="archive-item" data-series="{{ series_slug }}" data-search="{{ search_blob | escape }}">
+        <div class="archive-meta">
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+          <span class="archive-badge">{{ series_label }}</span>
+          {% if post.audio_url %}
+            {% assign mins = post.audio_duration | default: 0 | divided_by: 60 %}
+            <span class="archive-audio-badge">Audio{% if mins > 0 %} · {{ mins }}m{% endif %}</span>
+          {% endif %}
+        </div>
+        <h2 class="archive-title">
+          <a class="archive-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
         </h2>
+        {% if preview and preview != "" %}
+        <p class="archive-excerpt">{{ preview }}</p>
+        {% endif %}
       </li>
     {% endfor %}
   </ul>
 
-  <p class="rss-subscribe">subscribe <a href="{{ "/feed.xml" | prepend: site.baseurl }}">via RSS</a></p>
-
-</div>
+  <p id="archive-empty" class="archive-empty" hidden>No matching posts found. Try a broader search term or switch categories.</p>
+</section>

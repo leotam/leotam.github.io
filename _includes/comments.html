@@ -1,0 +1,20 @@
+{% if site.comments.provider == 'giscus' and site.comments.repo_id and site.comments.repo_id != "" and site.comments.category_id and site.comments.category_id != "" %}
+<section class="comments-section" aria-label="Comments">
+  <h2 class="comments-heading">Discussion</h2>
+  <script src="https://giscus.app/client.js"
+          data-repo="{{ site.comments.repo }}"
+          data-repo-id="{{ site.comments.repo_id }}"
+          data-category="{{ site.comments.category }}"
+          data-category-id="{{ site.comments.category_id }}"
+          data-mapping="pathname"
+          data-strict="0"
+          data-reactions-enabled="1"
+          data-emit-metadata="0"
+          data-input-position="top"
+          data-theme="preferred_color_scheme"
+          data-lang="en"
+          crossorigin="anonymous"
+          async>
+  </script>
+</section>
+{% endif %}

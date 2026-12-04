@@ -2,8 +2,9 @@
  * Syntax highlighting styles
  */
 .highlight {
-    background: #fff;
-    @extend %vertical-rhythm;
+    background: var(--bg-code);
+    margin-bottom: 1.25rem;
+    border-radius: var(--radius-sm);
 
     .c     { color: #998; font-style: italic } // Comment
     .err   { color: #a61717; background-color: #e3d2d2 } // Error
@@ -69,4 +70,14 @@
 {
     margin: 0 auto;
     display: block;
+}
+
+[data-theme="dark"] .highlight {
+    .c, .cm, .c1, .cs { color: #94a3b8; }
+    .k, .kc, .kd, .kp, .kr, .ow { color: #c084fc; }
+    .kt, .nc { color: #38bdf8; }
+    .m, .mf, .mh, .mi, .mo, .il { color: #fbbf24; }
+    .s, .sb, .sc, .sd, .s2, .se, .sh, .si, .sx, .s1 { color: #86efac; }
+    .na, .nb, .no, .nv, .vc, .vg, .vi { color: #67e8f9; }
+    .nf, .nt { color: #93c5fd; }
 }

@@ -1,0 +1,86 @@
+<script>
+(function () {
+  // 1. Dark/Light theme toggle
+  var toggle = document.getElementById('theme-toggle');
+  if (toggle) {
+    toggle.addEventListener('click', function () {
+      var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      var next = isDark ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+    });
+  }
+
+  // 2. Copy link / RSS URL buttons
+  document.querySelectorAll('[data-copy-url]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var url = btn.getAttribute('data-copy-url');
+      var orig = btn.textContent;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () {
+          btn.textContent = 'Copied!';
+          setTimeout(function () { btn.textContent = orig; }, 1800);
+        });
+      }
+    });
+  });
+
+  // 3. Homepage archive filtering & instant search
+  var list = document.getElementById('post-archive');
+  if (!list) return;
+  var items = Array.prototype.slice.call(list.querySelectorAll('.archive-item'));
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.filter-tab'));
+  var search = document.getElementById('archive-search');
+  var countEl = document.getElementById('archive-count');
+  var emptyEl = document.getElementById('archive-empty');
+  var activeSeries = 'all';
+
+  function applyFilter() {
+    var q = (search ? search.value : '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function (el) {
+      var s = el.getAttribute('data-series') || '';
+      var hay = el.getAttribute('data-search') || '';
+      var okSeries = activeSeries === 'all' || s === activeSeries;
+      var okQuery = !q || hay.indexOf(q) !== -1;
+      var visible = okSeries && okQuery;
+      el.hidden = !visible;
+      if (visible) shown++;
+    });
+    if (countEl) {
+      countEl.textContent = shown + (shown === 1 ? ' post' : ' posts');
+    }
+    if (emptyEl) {
+      emptyEl.hidden = shown > 0;
+    }
+  }
+
+  function setSeries(series) {
+    activeSeries = series || 'all';
+    tabs.forEach(function (t) {
+      var isMatch = t.getAttribute('data-series') === activeSeries;
+      t.classList.toggle('is-active', isMatch);
+      t.setAttribute('aria-pressed', isMatch ? 'true' : 'false');
+    });
+    applyFilter();
+  }
+
+  tabs.forEach(function (t) {
+    t.addEventListener('click', function () {
+      setSeries(t.getAttribute('data-series'));
+    });
+  });
+  if (search) {
+    search.addEventListener('input', applyFilter);
+  }
+
+  // Deep link support (?series=paper-reviews)
+  try {
+    var params = new URLSearchParams(window.location.search);
+    var initSeries = params.get('series');
+    if (initSeries && tabs.some(function (t) { return t.getAttribute('data-series') === initSeries; })) {
+      setSeries(initSeries);
+    }
+  } catch (e) {}
+})();
+</script>

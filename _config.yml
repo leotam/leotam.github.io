@@ -1,15 +1,81 @@
 # Site settings
-title: Leonidas Tam Blog
-email:  
-description: > # this means to ignore newlines until "baseurl:"
-  Hi, I’m Leo, Head of Engineering at Amicus.ai.
-  Take with a grain of salt some thoughts on AI and related events.
-url: "http://leotam.github.io" # the base hostname & protocol for your site
+title: "Leonidas Tam, PhD"
+subtitle: "AI Research, Quantitative Investing & Systems Engineering"
+author: "Leonidas Tam, PhD"
+email: ""
+description: >-
+  Plain-English AI paper reviews, audio overviews, and quantitative investing essays
+  by Leonidas Tam, PhD — Co-founder of Amicus AI Advisors, former Senior Research
+  Scientist at NVIDIA, and author of Truth Engine: Applying AI to Investing.
+
+url: "https://leotam.github.io"
+baseurl: ""
+lang: en
+
+# Profiles & Owned Ecosystem
 twitter_username: LeoKTam
-github_username:  leotam
+github_username: leotam
+amicus_url: "https://www.amicus.ai"
+amicus_tools_url: "https://amicus.ai/tools"
+calendly_url: "https://calendly.com/leotam/30min"
+book_url: "https://www.amazon.com/dp/B0CMPQR2FH"
+book_title: "Truth Engine: Applying AI to Investing"
+scholar_url: "https://scholar.google.com/citations?user=ItNIda0AAAAJ&hl=en"
+
+# Default social / podcast artwork
+default_og_image: "/assets/amicus-logo-square.png"
+
+# Owned Newsletter Funnel (zero platform middleman / zero reader siphoning)
+# Set form_action to activate direct email capture with your chosen provider:
+#   - Kit (ConvertKit): https://app.kit.com/forms/YOUR_FORM_ID/subscriptions  (email_field: email_address)
+#   - Buttondown:       https://buttondown.com/api/emails/embed-subscribe/YOUR_USERNAME (email_field: email)
+#   - Beehiiv:          https://embeds.beehiiv.com/YOUR_EMBED_ID (or custom action URL; email_field: email)
+newsletter:
+  provider: "kit"
+  form_action: ""
+  email_field: "email_address"
+  heading: "Get new AI paper reviews & essays directly"
+  subcopy: >-
+    Plain-English reviews of frontier AI papers with NotebookLM audio overviews,
+    full transcripts, and quantitative investing notes. Free — owned domain,
+    no algorithm, no competing newsletter popups.
+
+# Podcast RSS feed metadata (/podcast.xml)
+podcast:
+  title: "Amicus AI Research — Paper Reviews with Leonidas Tam, PhD"
+  subtitle: "Plain-English reviews of NeurIPS, ICLR, ICML, AAAI, and CVPR papers with NotebookLM audio overviews."
+  author: "Leonidas Tam, PhD"
+  category: "Technology"
+  language: "en-us"
+  explicit: "false"
+
+# Optional Privacy-Friendly Analytics (Universal Analytics UA-80714260-1 removed)
+analytics:
+  plausible_domain: ""
+  ga4_id: ""
+  cloudflare_token: ""
+
+# Optional Native Comments via Giscus (GitHub Discussions — zero ads/tracking)
+comments:
+  provider: "giscus"
+  repo: "leotam/leotam.github.io"
+  repo_id: ""
+  category: "Announcements"
+  category_id: ""
 
 # Build settings
 markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+future: true
 
-# Google services
-google_analytics: UA-80714260-1
+exclude:
+  - _site
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - MIGRATION.md
+  - scripts
+  - vendor
+  - .DS_Store

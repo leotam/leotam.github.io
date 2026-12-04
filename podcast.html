@@ -1,0 +1,42 @@
+---
+layout: page
+title: Podcast
+permalink: /podcast/
+description: "Plain-English AI paper reviews with NotebookLM Audio Overviews and full transcripts by Leonidas Tam, PhD. Subscribe via Podcast RSS."
+---
+
+<p class="podcast-page-intro">
+  Every episode pairs a frontier NeurIPS, ICLR, ICML, AAAI, or CVPR paper with my practitioner commentary
+  and a full NotebookLM Audio Overview + searchable transcript.
+</p>
+
+<div class="podcast-subscribe-strip">
+  <a class="btn-primary" href="{{ '/podcast.xml' | relative_url }}">Podcast RSS Feed</a>
+  <button class="btn-secondary" type="button" data-copy-url="{{ '/podcast.xml' | absolute_url }}">Copy Podcast Feed URL</button>
+</div>
+
+<ul class="episode-list">
+  {% for post in site.posts %}
+    {% if post.audio_url %}
+    <li class="episode-item">
+      <div class="episode-meta">
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+        {% if post.audio_duration %}
+          {% assign mins = post.audio_duration | divided_by: 60 %}
+          <span aria-hidden="true">·</span>
+          <span>{{ mins }} min listen</span>
+        {% endif %}
+      </div>
+      <h2 class="episode-title">
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      </h2>
+      {% if post.subtitle or post.description %}
+      <p class="episode-desc">{{ post.subtitle | default: post.description }}</p>
+      {% endif %}
+      <audio class="episode-audio" controls preload="none">
+        <source src="{{ post.audio_url }}" type="audio/mpeg">
+      </audio>
+    </li>
+    {% endif %}
+  {% endfor %}
+</ul>

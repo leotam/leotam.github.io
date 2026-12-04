@@ -1,0 +1,10 @@
+{% assign share_url = page.url | replace: 'index.html', '' | absolute_url | url_encode %}
+{% assign share_title = page.title | url_encode %}
+<div class="share-bar" aria-label="Share this post">
+  <span class="share-label">Share this post</span>
+  <div class="share-actions">
+    <button class="btn-ghost btn-sm" type="button" data-copy-url="{{ page.url | replace: 'index.html', '' | absolute_url }}">Copy link</button>
+    <a class="btn-ghost btn-sm" href="https://x.com/intent/tweet?text={{ share_title }}&amp;url={{ share_url }}{% if site.twitter_username %}&amp;via={{ site.twitter_username }}{% endif %}" target="_blank" rel="noopener noreferrer">Post on X</a>
+    <a class="btn-ghost btn-sm" href="https://www.linkedin.com/sharing/share-offsite/?url={{ share_url }}" target="_blank" rel="noopener noreferrer">Share on LinkedIn</a>
+  </div>
+</div>

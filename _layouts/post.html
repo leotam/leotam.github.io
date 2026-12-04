@@ -1,15 +1,91 @@
 ---
 layout: default
 ---
-<div class="post">
+{% assign series_slug = page.series %}
+{% unless series_slug %}
+  {% assign yr = page.date | date: "%Y" | plus: 0 %}
+  {% if yr <= 2020 %}
+    {% assign series_slug = "deep-learning" %}
+  {% else %}
+    {% assign series_slug = "ai-investing" %}
+  {% endif %}
+{% endunless %}
 
+{% case series_slug %}
+  {% when "paper-reviews" %}{% assign series_label = "AI Paper Reviews" %}
+  {% when "ai-investing" %}{% assign series_label = "AI & Investing" %}
+  {% when "essays" %}{% assign series_label = "Essays & Strategy" %}
+  {% when "deep-learning" %}{% assign series_label = "Early Deep Learning" %}
+  {% else %}{% assign series_label = "Writing" %}
+{% endcase %}
+
+{% assign word_count = content | strip_html | number_of_words %}
+{% assign read_mins = word_count | divided_by: 220 %}
+{% if read_mins < 1 %}{% assign read_mins = 1 %}{% endif %}
+
+<article class="post">
   <header class="post-header">
+    <div class="post-kicker">
+      <a class="series-pill" href="{{ '/?series=' | append: series_slug | relative_url }}">{{ series_label }}</a>
+      {% if page.audio_url %}
+        {% assign audio_mins = page.audio_duration | default: 0 | divided_by: 60 %}
+        <span class="audio-pill">Podcast{% if audio_mins > 0 %} · {{ audio_mins }} min{% endif %}</span>
+      {% endif %}
+    </div>
+
     <h1 class="post-title">{{ page.title }}</h1>
-    <p class="post-meta">{{ page.date | date: "%b %-d, %Y" }}{% if page.author %} • {{ page.author }}{% endif %}{% if page.meta %} • {{ page.meta }}{% endif %}</p>
+
+    {% if page.subtitle %}
+    <p class="post-subtitle">{{ page.subtitle }}</p>
+    {% endif %}
+
+    <div class="post-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+      <span aria-hidden="true">·</span>
+      <span>{{ page.author | default: site.author }}</span>
+      <span aria-hidden="true">·</span>
+      {% if page.audio_url %}
+        <span>Commentary + Transcript</span>
+      {% else %}
+        <span>{{ read_mins }} min read</span>
+      {% endif %}
+    </div>
+
+    {% if page.paper_url and page.paper_title %}
+    <div class="paper-source-bar">
+      <span class="paper-source-label">Reviewed paper</span>
+      <a href="{{ page.paper_url }}" target="_blank" rel="noopener noreferrer">{{ page.paper_title }} &nearr;</a>
+    </div>
+    {% endif %}
   </header>
 
-  <article class="post-content">
+  <div class="post-content">
     {{ content }}
-  </article>
+  </div>
 
-</div>
+  <footer class="post-footer">
+    {% include share-bar.html %}
+    {% include subscribe-box.html id="post" %}
+    {% include cta-consulting.html %}
+    {% include comments.html %}
+
+    {% if page.previous.url or page.next.url %}
+    <nav class="post-nav" aria-label="Adjacent posts">
+      {% if page.previous.url %}
+      <a class="post-nav-link post-nav-prev" href="{{ page.previous.url | relative_url }}">
+        <span class="post-nav-dir">&larr; Older</span>
+        <span class="post-nav-title">{{ page.previous.title }}</span>
+      </a>
+      {% else %}
+      <span></span>
+      {% endif %}
+      {% if page.next.url %}
+      <a class="post-nav-link post-nav-next" href="{{ page.next.url | relative_url }}">
+        <span class="post-nav-dir">Newer &rarr;</span>
+        <span class="post-nav-title">{{ page.next.title }}</span>
+      </a>
+      {% endif %}
+    </nav>
+    {% endif %}
+  </footer>
+</article>

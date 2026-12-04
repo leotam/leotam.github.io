@@ -1,0 +1,38 @@
+<section class="subscribe-card" aria-label="Subscribe to updates">
+  <div class="subscribe-card-inner">
+    <p class="subscribe-eyebrow">Direct Distribution · Zero Platform Middleman</p>
+    <h2 class="subscribe-heading">{{ site.newsletter.heading | default: "Get new posts directly" }}</h2>
+    <p class="subscribe-copy">{{ site.newsletter.subcopy }}</p>
+
+    {% if site.newsletter.form_action and site.newsletter.form_action != "" %}
+      <form class="subscribe-form" action="{{ site.newsletter.form_action }}" method="post" target="_blank" rel="noopener noreferrer">
+        <label class="sr-only" for="sub-email-{{ include.id | default: 'main' }}">Email address</label>
+        <input
+          id="sub-email-{{ include.id | default: 'main' }}"
+          class="subscribe-input"
+          type="email"
+          name="{{ site.newsletter.email_field | default: 'email_address' }}"
+          placeholder="you@domain.com"
+          autocomplete="email"
+          required
+        >
+        <button class="btn-primary" type="submit">Subscribe</button>
+      </form>
+      <div class="subscribe-alt-links">
+        <span>Or follow natively:</span>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS Feed</a>
+        <span aria-hidden="true">·</span>
+        <a href="{{ '/podcast.xml' | relative_url }}">Podcast RSS</a>
+      </div>
+    {% else %}
+      <div class="subscribe-feed-actions">
+        <a class="btn-primary" href="{{ '/feed.xml' | relative_url }}">Subscribe via RSS</a>
+        <a class="btn-secondary" href="{{ '/podcast.xml' | relative_url }}">Podcast RSS (36+ Episodes)</a>
+        <button class="btn-ghost" type="button" data-copy-url="{{ '/feed.xml' | absolute_url }}">Copy RSS URL</button>
+      </div>
+      <p class="subscribe-note">
+        Works in Feedly, NetNewsWire, Reeder, Apple Podcasts, Overcast, and Pocket Casts.
+      </p>
+    {% endif %}
+  </div>
+</section>

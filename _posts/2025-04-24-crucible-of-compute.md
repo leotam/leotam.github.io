@@ -1,0 +1,34 @@
+---
+layout: post
+title: "Crucible of Compute"
+subtitle: "Graphics Matter"
+date: 2025-04-24 17:20:19 +0000
+permalink: /p/crucible-of-compute/
+description: "Graphics Matter"
+image: "/assets/substack/images/6a7832fc-5383-43a3-b9bc-3cc18a09-a40e7ce46bd1.png"
+series: essays
+categories: [essays]
+original_url: "https://amicusai.substack.com/p/crucible-of-compute"
+---
+
+<p>You are Pat Gelsinger, future Intel CEO, watching as Paul Otellini cancels your GPU project, Larrabee. <br><br>"ASICs are the future," and “We’re focused on compute.”</p>
+
+<p>The year is 2010. <br><br>Let’s look at what’s happening right now.<br><br><strong>The Rise of ASICs... Again</strong><br>Yes, ASICs are in vogue. <br><br>Fast followers are designing accelerators for everything from video transcoding to LLM inference. <br><br>Broadcom, the conglomerate, is fabricating ASICs for Meta, AWS, and especially Google. <br><br>Google’s TPU is a custom ASIC story that Broadcom brought to life.<br><br>But make no mistake. The ASIC explosion is not a rejection of graphics. It’s an echo of it.<br><br>Intel lost because they never developed the instincts to survive in graphics. <br><br>They didn’t cut their teeth in this proving ground of parallel compute.<br><br><strong>Let’s back up. What is graphics?</strong><br><br>It's orchestrating billions of calculations to render millions of pixels at rates of 240 fps.</p>
+
+<figure class="post-figure">
+  <img src="/assets/substack/images/66fb8c31-768f-47de-a1a2-2ba1a35f-24ef6b06d9e0.png" alt="" loading="lazy" decoding="async">
+</figure>
+
+<p><em>Figure 1: Pixels vs Simulation Depth. Increasing pixels on a log scale is paired with increasing simulation complexity (ray bounces) for two scaling dimensions.<br></em><br>How? <br><br>Simulate complex physical systems: light interactions, shadowing and reflections, particle effects, deformations – all real-time. <br><br>At 4K resolution (8.3M pixels) 144Hz, that's 1.2 Bn pixels per second. <br><br>Each pixel requires dozens or hundreds of ops for texture sampling, shading, ray tracing, and post (bloom, tone-mapping, color grading).<br><br>Does this sound familiar?<br><br>AI has the atomic unit of the neuron, just like graphics has the pixel. This is the atomic demand of modern compute.<br><br><strong>Atomic Means Irreducible<br></strong>Refining the neuron exposes memory bottlenecks, instruction-level parallelism, synchronization overhead, and power constraints in one go.<br><br>You either have the best neurons or you're an also-ran.</p>
+
+<figure class="post-figure">
+  <img src="/assets/substack/images/3e90ec5e-e995-45d1-9f4d-e110ecae-bdcd8e74c723.png" alt="" loading="lazy" decoding="async">
+</figure>
+
+<p><em>Figure 2: The Graphics Gauntlet. Application demands are not created equal when comparing thread synchronization complexity and bandwidth usage. Graphics and ML are surprisingly well-matched.<br></em><br>Graphics beats AI in one dimension. It's a potent man-machine interface for parallel developers. <br><br>When you can see the results of your code, it hits in a tight feedback loop.<br><br>Programmers relish game development for the pure Ferrari-like feedback.<br><br>Credible compute architectures from NVIDIA’s CUDA stack to Apple’s Metal are forged in the fire of graphics. <br><br>This isn't a side effect. It's the cause.<br><br><strong>Projection, Abstraction, and World Modeling</strong><br>Like an AI, a graphics engine must model light, texture, motion, occlusion, and more. <br><br>This is endlessly deep, embarrassingly parallel, and directly useful.<br><br>So no, graphics isn’t irrelevant. It’s the battlefield. The harsh environment where only good architecture survives.<br><br>Any company serious about compute, must pass through the crucible of graphics.<br><br>Not because it’s trendy. But because it’s fundamental.<br><br><strong>References</strong></p>
+
+<p>We discussed the importance of feedback in the section on competitive poker: https://www.amazon.com/Truth-Engine-Applying-AI-Investing/dp/B0CMRC6WR6</p>
+
+<p>Figure 1: "Pixels/mm² vs. Simulation Depth"<br>Historical GPU Die Metrics &amp; Simulation Complexity<br>GPU Die Size &amp; Pixel Fill Rates TechPowerUp GPU Database<br><a href="https://www.techpowerup.com/gpu-specs/" target="_blank" rel="noopener noreferrer">https://www.techpowerup.com/gpu-specs/</a><br>(Includes die sizes, pixel/texel rates for every major GPU since 2000)<br><br>Simulation Depth (Ray Bounces / Shading Models)<br>"Ray Tracing Gems" by Morgan McGuire, NVIDIA (2019)<br><a href="https://developer.nvidia.com/ray-tracing-gems" target="_blank" rel="noopener noreferrer">https://developer.nvidia.com/ray-tracing-gems</a><br>(Comprehensive guide to rendering techniques used in real-time engines)<br><br>GPU Architecture Trends<br>AnandTech GPU Deep Dives<br><a href="https://www.anandtech.com/tag/gpu" target="_blank" rel="noopener noreferrer">https://www.anandtech.com/tag/gpu</a><br>(Provides die size and performance comparisons across generations of GPUs)<br><br>Moore's Law and Simulation Scaling<br>"The Future of Computing Performance" – National Academies Press (2011)</p>
+
+<p>Figure 2: "The Graphics Gauntlet"<br>Effective Parallelism by Domain<br>Web Browsing Thread Count<br>Microsoft Performance Tuning Guidelines for Windows Server 2016<br><a href="https://docs.microsoft.com/en-us/windows-server/administration/performance-tuning/role/web-server/" target="_blank" rel="noopener noreferrer">https://docs.microsoft.com/en-us/windows-server/administration/performance-tuning/role/web-server/</a><br>(Thread usage under web loads)<br><br>Video Playback GPU Load<br>Intel Graphics Performance Analyzers: Media Workloads<br><a href="https://www.intel.com/content/www/us/en/developer/tools/graphics-performance-analyzers/overview.html" target="_blank" rel="noopener noreferrer">https://www.intel.com/content/www/us/en/developer/tools/graphics-performance-analyzers/overview.html</a><br><br>Machine Learning Parallelism (Inference &amp; Training)<br>MLPerf Inference v3.1 Results (2023)<br><a href="https://mlcommons.org/en/inference-datacenter-31/" target="_blank" rel="noopener noreferrer">https://mlcommons.org/en/inference-datacenter-31/</a><br>(Comparative thread/stream counts and performance across CPU/GPU/ASIC platforms)<br><br>Graphics Rendering Threading Model<br>NVIDIA Turing Architecture Whitepaper<br><a href="https://images.nvidia.com/aem-dam/en-zz/Solutions/design-visualization/technologies/turing-architecture/NVIDIA-Turing-Architecture-Whitepaper.pdf" target="_blank" rel="noopener noreferrer">https://images.nvidia.com/aem-dam/en-zz/Solutions/design-visualization/technologies/turing-architecture/NVIDIA-Turing-Architecture-Whitepaper.pdf</a><br>(Includes shader unit count, SM configuration, and theoretical parallel throughput)</p>

@@ -1,15 +1,141 @@
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}</title>
-  <meta name="description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description }}{% endif %}">
+  {% assign page_title = page.title | default: site.title %}
+  {% if page.title %}
+    {% assign full_title = page.title | append: " | " | append: site.title %}
+  {% else %}
+    {% assign full_title = site.title | append: " — " | append: site.subtitle %}
+  {% endif %}
+  {% assign page_desc = page.description | default: page.subtitle | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 %}
+  {% assign canonical_url = page.url | replace: 'index.html', '' | absolute_url %}
+  {% assign og_image_path = page.image | default: site.default_og_image %}
+  {% if og_image_path contains '://' %}
+    {% assign og_image_url = og_image_path %}
+  {% else %}
+    {% assign og_image_url = og_image_path | absolute_url %}
+  {% endif %}
 
-  <link rel="stylesheet" href="{{ "/css/main.css" | prepend: site.baseurl }}">
-  <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
-  <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ "/feed.xml" | prepend: site.baseurl | prepend: site.url }}" />
+  <title>{{ full_title | escape }}</title>
+  <meta name="description" content="{{ page_desc | escape }}">
+  <meta name="author" content="{{ page.author | default: site.author | escape }}">
+  <link rel="canonical" href="{{ canonical_url }}">
+
+  <!-- Open Graph -->
+  <meta property="og:site_name" content="{{ site.title | escape }}">
+  <meta property="og:title" content="{{ page_title | escape }}">
+  <meta property="og:description" content="{{ page_desc | escape }}">
+  <meta property="og:url" content="{{ canonical_url }}">
+  <meta property="og:image" content="{{ og_image_url }}">
+  {% if page.layout == 'post' %}
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+  <meta property="article:author" content="{{ page.author | default: site.author | escape }}">
+  {% else %}
+  <meta property="og:type" content="website">
+  {% endif %}
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  {% if site.twitter_username %}
+  <meta name="twitter:site" content="@{{ site.twitter_username }}">
+  <meta name="twitter:creator" content="@{{ site.twitter_username }}">
+  {% endif %}
+  <meta name="twitter:title" content="{{ page_title | escape }}">
+  <meta name="twitter:description" content="{{ page_desc | escape }}">
+  <meta name="twitter:image" content="{{ og_image_url }}">
+
+  <!-- Feeds & Icons -->
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}">
+  <link rel="alternate" type="application/rss+xml" title="{{ site.title | escape }} — All Posts" href="{{ '/feed.xml' | absolute_url }}">
+  <link rel="alternate" type="application/rss+xml" title="{{ site.podcast.title | escape }} (Podcast)" href="{{ '/podcast.xml' | absolute_url }}">
+
+  <!-- Theme initialization before paint -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (saved === 'dark' || (!saved && prefersDark)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="{{ '/css/main.css' | relative_url }}">
+
+  <!-- Structured Data (JSON-LD) -->
+  {% if page.layout == 'post' %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": {{ page.title | jsonify }},
+    "description": {{ page_desc | jsonify }},
+    "url": {{ canonical_url | jsonify }},
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": {{ canonical_url | jsonify }}
+    },
+    "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+    "dateModified": {{ page.last_modified_at | default: page.date | date_to_xmlschema | jsonify }},
+    "image": {{ og_image_url | jsonify }},
+    "author": {
+      "@type": "Person",
+      "name": {{ page.author | default: site.author | jsonify }},
+      "url": {{ '/about/' | absolute_url | jsonify }},
+      "sameAs": [
+        "https://github.com/{{ site.github_username }}",
+        "https://x.com/{{ site.twitter_username }}",
+        {{ site.scholar_url | jsonify }},
+        {{ site.amicus_url | jsonify }}
+      ]
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": {{ site.author | jsonify }},
+      "url": {{ '/' | absolute_url | jsonify }}
+    }{% if page.audio_url %},
+    "associatedMedia": {
+      "@type": "AudioObject",
+      "contentUrl": {{ page.audio_url | jsonify }},
+      "encodingFormat": "audio/mpeg"{% if page.audio_bytes %},
+      "contentSize": "{{ page.audio_bytes }}"{% endif %}{% if page.audio_duration %},
+      "duration": "PT{{ page.audio_duration }}S"{% endif %}
+    }{% endif %}
+  }
+  </script>
+  {% else %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": {{ site.title | jsonify }},
+    "description": {{ site.description | strip_newlines | jsonify }},
+    "url": {{ '/' | absolute_url | jsonify }},
+    "author": {
+      "@type": "Person",
+      "name": {{ site.author | jsonify }},
+      "jobTitle": "Co-founder",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Amicus AI Advisors, LLC",
+        "url": {{ site.amicus_url | jsonify }}
+      },
+      "sameAs": [
+        "https://github.com/{{ site.github_username }}",
+        "https://x.com/{{ site.twitter_username }}",
+        {{ site.scholar_url | jsonify }},
+        {{ site.amicus_url | jsonify }}
+      ]
+    }
+  }
+  </script>
+  {% endif %}
+
   {% if jekyll.environment == 'production' %}
-  {% include analytics.html %}
+    {% include analytics.html %}
   {% endif %}
 </head>
