@@ -45,9 +45,14 @@ podcast:
   title: "Amicus AI Research — Paper Reviews with Leonidas Tam, PhD"
   subtitle: "Plain-English reviews of NeurIPS, ICLR, ICML, AAAI, and CVPR papers with NotebookLM audio overviews."
   author: "Leonidas Tam, PhD"
+  email: ""
+  cover_image: "/assets/podcast-cover.png"
   category: "Technology"
   language: "en-us"
   explicit: "false"
+
+# Optional Search Console verification meta tag content (e.g. from Google Search Console HTML tag method)
+google_site_verification: ""
 
 # Optional Privacy-Friendly Analytics (Universal Analytics UA-80714260-1 removed)
 analytics:

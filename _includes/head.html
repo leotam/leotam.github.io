@@ -21,6 +21,9 @@
   <meta name="description" content="{{ page_desc | escape }}">
   <meta name="author" content="{{ page.author | default: site.author | escape }}">
   <link rel="canonical" href="{{ canonical_url }}">
+  {% if site.google_site_verification and site.google_site_verification != "" %}
+  <meta name="google-site-verification" content="{{ site.google_site_verification | escape }}">
+  {% endif %}
 
   <!-- Open Graph -->
   <meta property="og:site_name" content="{{ site.title | escape }}">

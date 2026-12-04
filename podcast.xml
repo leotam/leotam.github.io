@@ -12,11 +12,22 @@ layout: null
     <atom:link href="{{ '/podcast.xml' | absolute_url }}" rel="self" type="application/rss+xml"/>
     <language>{{ site.podcast.language | default: "en-us" }}</language>
     <description>{{ site.podcast.subtitle | xml_escape }}</description>
+    <itunes:type>episodic</itunes:type>
     <itunes:author>{{ site.podcast.author | xml_escape }}</itunes:author>
     <itunes:summary>{{ site.podcast.subtitle | xml_escape }}</itunes:summary>
+    <itunes:owner>
+      <itunes:name>{{ site.podcast.author | xml_escape }}</itunes:name>{% assign pod_email = site.podcast.email | default: site.email %}{% if pod_email and pod_email != "" %}
+      <itunes:email>{{ pod_email | xml_escape }}</itunes:email>{% endif %}
+    </itunes:owner>
     <itunes:explicit>{{ site.podcast.explicit | default: "false" }}</itunes:explicit>
     <itunes:category text="{{ site.podcast.category | default: 'Technology' }}"/>
-    <itunes:image href="{{ site.default_og_image | absolute_url }}"/>
+    {% assign pod_cover = site.podcast.cover_image | default: site.default_og_image | absolute_url %}
+    <itunes:image href="{{ pod_cover }}"/>
+    <image>
+      <url>{{ pod_cover }}</url>
+      <title>{{ site.podcast.title | xml_escape }}</title>
+      <link>{{ '/podcast/' | absolute_url }}</link>
+    </image>
     <pubDate>{{ site.time | date_to_rfc822 }}</pubDate>
     <lastBuildDate>{{ site.time | date_to_rfc822 }}</lastBuildDate>
     {% for post in site.posts %}
@@ -29,6 +40,7 @@ layout: null
         <description>{{ post.description | default: post.subtitle | default: post.excerpt | strip_html | normalize_whitespace | xml_escape }}</description>
         <itunes:author>{{ site.podcast.author | xml_escape }}</itunes:author>
         <itunes:summary>{{ post.description | default: post.subtitle | default: post.excerpt | strip_html | normalize_whitespace | xml_escape }}</itunes:summary>
+        <itunes:episodeType>full</itunes:episodeType>
         {% if post.audio_duration %}
         <itunes:duration>{{ post.audio_duration }}</itunes:duration>
         {% endif %}
