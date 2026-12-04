@@ -7,7 +7,7 @@ permalink: /p/curing-ai-amnesia/
 description: "A Foreign Intelligence"
 series: paper-reviews
 categories: [paper-reviews]
-audio_url: "https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-04-07-curing-ai-amnesia.mp3"
+audio_url: "https://leotam.github.io/podcast-media/episodes/2026-04-07-curing-ai-amnesia.mp3"
 audio_duration: 1330
 audio_bytes: 15966387
 original_url: "https://amicusai.substack.com/p/curing-ai-amnesia"
@@ -45,11 +45,11 @@ original_url: "https://amicusai.substack.com/p/curing-ai-amnesia"
     <span class="podcast-duration">22:10</span>
   </div>
   <audio controls preload="metadata">
-    <source src="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-04-07-curing-ai-amnesia.mp3" type="audio/mpeg">
+    <source src="https://leotam.github.io/podcast-media/episodes/2026-04-07-curing-ai-amnesia.mp3" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
   <div class="podcast-player-footer">
-    <a href="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-04-07-curing-ai-amnesia.mp3" download>Download MP3</a>
+    <a href="https://leotam.github.io/podcast-media/episodes/2026-04-07-curing-ai-amnesia.mp3" download>Download MP3</a>
     <span aria-hidden="true">·</span>
     <a href="/podcast.xml">Subscribe via Podcast RSS</a>
   </div>

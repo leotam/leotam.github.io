@@ -8,7 +8,7 @@ description: "The best way to predict the future is to create it. The second bes
 image: "/assets/substack/images/a32b3e00-e06e-4e4a-a8c1-f727f3f0-3235687783bf.png"
 series: paper-reviews
 categories: [paper-reviews]
-audio_url: "https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-11-30-journal-club-neurips-2025-best-paper.mp3"
+audio_url: "https://leotam.github.io/podcast-media/episodes/2025-11-30-journal-club-neurips-2025-best-paper.mp3"
 audio_duration: 785
 audio_bytes: 9421460
 original_url: "https://amicusai.substack.com/p/journal-club-neurips-2025-best-paper"
@@ -38,11 +38,11 @@ original_url: "https://amicusai.substack.com/p/journal-club-neurips-2025-best-pa
     <span class="podcast-duration">13:05</span>
   </div>
   <audio controls preload="metadata">
-    <source src="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-11-30-journal-club-neurips-2025-best-paper.mp3" type="audio/mpeg">
+    <source src="https://leotam.github.io/podcast-media/episodes/2025-11-30-journal-club-neurips-2025-best-paper.mp3" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
   <div class="podcast-player-footer">
-    <a href="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-11-30-journal-club-neurips-2025-best-paper.mp3" download>Download MP3</a>
+    <a href="https://leotam.github.io/podcast-media/episodes/2025-11-30-journal-club-neurips-2025-best-paper.mp3" download>Download MP3</a>
     <span aria-hidden="true">·</span>
     <a href="/podcast.xml">Subscribe via Podcast RSS</a>
   </div>

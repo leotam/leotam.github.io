@@ -8,7 +8,7 @@ description: "Do language models build latent taxonomies? A former NVIDIA resear
 image: "/assets/substack/images/90c3e2ad-b713-42f4-8327-937a1328-727177b2045c.png"
 series: paper-reviews
 categories: [paper-reviews]
-audio_url: "https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-12-01-latent-taxonomies-a-statistical-parlor.mp3"
+audio_url: "https://leotam.github.io/podcast-media/episodes/2026-12-01-latent-taxonomies-a-statistical-parlor.mp3"
 audio_duration: 1258
 audio_bytes: 15094629
 paper_title: "Latent Taxonomies: How Property Induction Develops in Language Model Pre-training"
@@ -48,11 +48,11 @@ original_url: "https://amicusai.substack.com/p/latent-taxonomies-a-statistical-p
     <span class="podcast-duration">20:58</span>
   </div>
   <audio controls preload="metadata">
-    <source src="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-12-01-latent-taxonomies-a-statistical-parlor.mp3" type="audio/mpeg">
+    <source src="https://leotam.github.io/podcast-media/episodes/2026-12-01-latent-taxonomies-a-statistical-parlor.mp3" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
   <div class="podcast-player-footer">
-    <a href="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-12-01-latent-taxonomies-a-statistical-parlor.mp3" download>Download MP3</a>
+    <a href="https://leotam.github.io/podcast-media/episodes/2026-12-01-latent-taxonomies-a-statistical-parlor.mp3" download>Download MP3</a>
     <span aria-hidden="true">·</span>
     <a href="/podcast.xml">Subscribe via Podcast RSS</a>
   </div>

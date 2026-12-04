@@ -7,7 +7,7 @@ description: "In this series, we review scientific papers in an approachable way
 image: "/assets/substack/images/cf9adc3f-3c1b-4ad8-816c-33a7b153-c8cecabfb259.png"
 series: paper-reviews
 categories: [paper-reviews]
-audio_url: "https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-05-14-the-s-and-p-500-problem-that-breaks.mp3"
+audio_url: "https://leotam.github.io/podcast-media/episodes/2026-05-14-the-s-and-p-500-problem-that-breaks.mp3"
 audio_duration: 1472
 audio_bytes: 17663511
 original_url: "https://amicusai.substack.com/p/the-s-and-p-500-problem-that-breaks"
@@ -47,11 +47,11 @@ original_url: "https://amicusai.substack.com/p/the-s-and-p-500-problem-that-brea
     <span class="podcast-duration">24:32</span>
   </div>
   <audio controls preload="metadata">
-    <source src="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-05-14-the-s-and-p-500-problem-that-breaks.mp3" type="audio/mpeg">
+    <source src="https://leotam.github.io/podcast-media/episodes/2026-05-14-the-s-and-p-500-problem-that-breaks.mp3" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
   <div class="podcast-player-footer">
-    <a href="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-05-14-the-s-and-p-500-problem-that-breaks.mp3" download>Download MP3</a>
+    <a href="https://leotam.github.io/podcast-media/episodes/2026-05-14-the-s-and-p-500-problem-that-breaks.mp3" download>Download MP3</a>
     <span aria-hidden="true">·</span>
     <a href="/podcast.xml">Subscribe via Podcast RSS</a>
   </div>

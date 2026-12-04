@@ -8,7 +8,7 @@ description: "Medical AI Fails at the Unknown"
 image: "/assets/substack/images/a2f8d99c-ad79-4a2b-9d3b-b51cde8a-49b25a2c5d4d.png"
 series: paper-reviews
 categories: [paper-reviews]
-audio_url: "https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-01-06-ai-mistakes-your-eye-socket-for-a.mp3"
+audio_url: "https://leotam.github.io/podcast-media/episodes/2026-01-06-ai-mistakes-your-eye-socket-for-a.mp3"
 audio_duration: 734
 audio_bytes: 8805493
 original_url: "https://amicusai.substack.com/p/ai-mistakes-your-eye-socket-for-a"
@@ -40,11 +40,11 @@ original_url: "https://amicusai.substack.com/p/ai-mistakes-your-eye-socket-for-a
     <span class="podcast-duration">12:14</span>
   </div>
   <audio controls preload="metadata">
-    <source src="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-01-06-ai-mistakes-your-eye-socket-for-a.mp3" type="audio/mpeg">
+    <source src="https://leotam.github.io/podcast-media/episodes/2026-01-06-ai-mistakes-your-eye-socket-for-a.mp3" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
   <div class="podcast-player-footer">
-    <a href="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-01-06-ai-mistakes-your-eye-socket-for-a.mp3" download>Download MP3</a>
+    <a href="https://leotam.github.io/podcast-media/episodes/2026-01-06-ai-mistakes-your-eye-socket-for-a.mp3" download>Download MP3</a>
     <span aria-hidden="true">·</span>
     <a href="/podcast.xml">Subscribe via Podcast RSS</a>
   </div>

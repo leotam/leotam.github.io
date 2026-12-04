@@ -7,7 +7,7 @@ description: "In this series, we review NeurIPS, ICLR, AAAI, ICML, and CVPR pape
 image: "/assets/substack/images/HGwoeTDXsAAKfOC-1c6b53602cb1.jpg"
 series: paper-reviews
 categories: [paper-reviews]
-audio_url: "https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-04-28-anthropic-closes-in-on-generative.mp3"
+audio_url: "https://leotam.github.io/podcast-media/episodes/2026-04-28-anthropic-closes-in-on-generative.mp3"
 audio_duration: 1271
 audio_bytes: 15250110
 original_url: "https://amicusai.substack.com/p/anthropic-closes-in-on-generative"
@@ -50,11 +50,11 @@ original_url: "https://amicusai.substack.com/p/anthropic-closes-in-on-generative
     <span class="podcast-duration">21:11</span>
   </div>
   <audio controls preload="metadata">
-    <source src="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-04-28-anthropic-closes-in-on-generative.mp3" type="audio/mpeg">
+    <source src="https://leotam.github.io/podcast-media/episodes/2026-04-28-anthropic-closes-in-on-generative.mp3" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
   <div class="podcast-player-footer">
-    <a href="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-04-28-anthropic-closes-in-on-generative.mp3" download>Download MP3</a>
+    <a href="https://leotam.github.io/podcast-media/episodes/2026-04-28-anthropic-closes-in-on-generative.mp3" download>Download MP3</a>
     <span aria-hidden="true">·</span>
     <a href="/podcast.xml">Subscribe via Podcast RSS</a>
   </div>

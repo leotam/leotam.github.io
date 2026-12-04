@@ -8,7 +8,7 @@ description: "Creating Anti-Fragility With Entropy Regularization"
 image: "/assets/substack/images/90ce8946-17da-456a-b651-224c2162-4eb3813e23ba.png"
 series: paper-reviews
 categories: [paper-reviews]
-audio_url: "https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-01-11-why-humanoid-robots-fail.mp3"
+audio_url: "https://leotam.github.io/podcast-media/episodes/2026-01-11-why-humanoid-robots-fail.mp3"
 audio_duration: 942
 audio_bytes: 11300396
 original_url: "https://amicusai.substack.com/p/why-humanoid-robots-fail"
@@ -46,11 +46,11 @@ original_url: "https://amicusai.substack.com/p/why-humanoid-robots-fail"
     <span class="podcast-duration">15:42</span>
   </div>
   <audio controls preload="metadata">
-    <source src="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-01-11-why-humanoid-robots-fail.mp3" type="audio/mpeg">
+    <source src="https://leotam.github.io/podcast-media/episodes/2026-01-11-why-humanoid-robots-fail.mp3" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
   <div class="podcast-player-footer">
-    <a href="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-01-11-why-humanoid-robots-fail.mp3" download>Download MP3</a>
+    <a href="https://leotam.github.io/podcast-media/episodes/2026-01-11-why-humanoid-robots-fail.mp3" download>Download MP3</a>
     <span aria-hidden="true">·</span>
     <a href="/podcast.xml">Subscribe via Podcast RSS</a>
   </div>

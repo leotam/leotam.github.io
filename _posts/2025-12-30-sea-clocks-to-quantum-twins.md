@@ -8,7 +8,7 @@ description: "The Twin Paradox Goes Quantum: Testing Time at Its Limits"
 image: "/assets/substack/images/78e37c1a-3544-49d9-82f9-6d8b6c34-70d1abe8bc10.png"
 series: paper-reviews
 categories: [paper-reviews]
-audio_url: "https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-30-sea-clocks-to-quantum-twins.mp3"
+audio_url: "https://leotam.github.io/podcast-media/episodes/2025-12-30-sea-clocks-to-quantum-twins.mp3"
 audio_duration: 942
 audio_bytes: 18832856
 original_url: "https://amicusai.substack.com/p/sea-clocks-to-quantum-twins"
@@ -40,11 +40,11 @@ original_url: "https://amicusai.substack.com/p/sea-clocks-to-quantum-twins"
     <span class="podcast-duration">15:42</span>
   </div>
   <audio controls preload="metadata">
-    <source src="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-30-sea-clocks-to-quantum-twins.mp3" type="audio/mpeg">
+    <source src="https://leotam.github.io/podcast-media/episodes/2025-12-30-sea-clocks-to-quantum-twins.mp3" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
   <div class="podcast-player-footer">
-    <a href="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-30-sea-clocks-to-quantum-twins.mp3" download>Download MP3</a>
+    <a href="https://leotam.github.io/podcast-media/episodes/2025-12-30-sea-clocks-to-quantum-twins.mp3" download>Download MP3</a>
     <span aria-hidden="true">·</span>
     <a href="/podcast.xml">Subscribe via Podcast RSS</a>
   </div>

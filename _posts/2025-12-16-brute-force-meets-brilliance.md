@@ -8,7 +8,7 @@ description: "AlphaProof's Path to the IMO Podium"
 image: "/assets/substack/images/8dfbac21-fd75-4864-948f-cf9abd64-4762902d2a95.png"
 series: paper-reviews
 categories: [paper-reviews]
-audio_url: "https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-16-brute-force-meets-brilliance.mp3"
+audio_url: "https://leotam.github.io/podcast-media/episodes/2025-12-16-brute-force-meets-brilliance.mp3"
 audio_duration: 790
 audio_bytes: 9481019
 original_url: "https://amicusai.substack.com/p/brute-force-meets-brilliance"
@@ -42,11 +42,11 @@ original_url: "https://amicusai.substack.com/p/brute-force-meets-brilliance"
     <span class="podcast-duration">13:10</span>
   </div>
   <audio controls preload="metadata">
-    <source src="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-16-brute-force-meets-brilliance.mp3" type="audio/mpeg">
+    <source src="https://leotam.github.io/podcast-media/episodes/2025-12-16-brute-force-meets-brilliance.mp3" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
   <div class="podcast-player-footer">
-    <a href="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-16-brute-force-meets-brilliance.mp3" download>Download MP3</a>
+    <a href="https://leotam.github.io/podcast-media/episodes/2025-12-16-brute-force-meets-brilliance.mp3" download>Download MP3</a>
     <span aria-hidden="true">·</span>
     <a href="/podcast.xml">Subscribe via Podcast RSS</a>
   </div>

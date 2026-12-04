@@ -8,7 +8,7 @@ description: "The best way to predict the future is to create it. The second bes
 image: "/assets/substack/images/0a6c03de-d715-4da1-9a77-1d2b07c3-a686933b62d1.png"
 series: paper-reviews
 categories: [paper-reviews]
-audio_url: "https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-14-why-your-speech-dictation-keeps-failing.mp3"
+audio_url: "https://leotam.github.io/podcast-media/episodes/2025-12-14-why-your-speech-dictation-keeps-failing.mp3"
 audio_duration: 905
 audio_bytes: 10856209
 original_url: "https://amicusai.substack.com/p/why-your-speech-dictation-keeps-failing"
@@ -46,11 +46,11 @@ original_url: "https://amicusai.substack.com/p/why-your-speech-dictation-keeps-f
     <span class="podcast-duration">15:05</span>
   </div>
   <audio controls preload="metadata">
-    <source src="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-14-why-your-speech-dictation-keeps-failing.mp3" type="audio/mpeg">
+    <source src="https://leotam.github.io/podcast-media/episodes/2025-12-14-why-your-speech-dictation-keeps-failing.mp3" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
   <div class="podcast-player-footer">
-    <a href="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-14-why-your-speech-dictation-keeps-failing.mp3" download>Download MP3</a>
+    <a href="https://leotam.github.io/podcast-media/episodes/2025-12-14-why-your-speech-dictation-keeps-failing.mp3" download>Download MP3</a>
     <span aria-hidden="true">·</span>
     <a href="/podcast.xml">Subscribe via Podcast RSS</a>
   </div>

@@ -8,7 +8,7 @@ description: "The best way to predict the future is to create it. The second bes
 image: "/assets/substack/images/9efeb155-17de-459d-b766-e0a93eb4-df9d2c191f54.png"
 series: paper-reviews
 categories: [paper-reviews]
-audio_url: "https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-09-what-does-tennis-have-to-do-with.mp3"
+audio_url: "https://leotam.github.io/podcast-media/episodes/2025-12-09-what-does-tennis-have-to-do-with.mp3"
 audio_duration: 919
 audio_bytes: 11026110
 original_url: "https://amicusai.substack.com/p/what-does-tennis-have-to-do-with"
@@ -40,11 +40,11 @@ original_url: "https://amicusai.substack.com/p/what-does-tennis-have-to-do-with"
     <span class="podcast-duration">15:19</span>
   </div>
   <audio controls preload="metadata">
-    <source src="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-09-what-does-tennis-have-to-do-with.mp3" type="audio/mpeg">
+    <source src="https://leotam.github.io/podcast-media/episodes/2025-12-09-what-does-tennis-have-to-do-with.mp3" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
   <div class="podcast-player-footer">
-    <a href="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-09-what-does-tennis-have-to-do-with.mp3" download>Download MP3</a>
+    <a href="https://leotam.github.io/podcast-media/episodes/2025-12-09-what-does-tennis-have-to-do-with.mp3" download>Download MP3</a>
     <span aria-hidden="true">·</span>
     <a href="/podcast.xml">Subscribe via Podcast RSS</a>
   </div>

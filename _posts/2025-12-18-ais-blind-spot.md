@@ -8,7 +8,7 @@ description: "Models Can't Judge Their Own Images"
 image: "/assets/substack/images/7a56236f-5734-4b75-9e7a-712d078f-2df641638e4e.png"
 series: paper-reviews
 categories: [paper-reviews]
-audio_url: "https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-18-ais-blind-spot.mp3"
+audio_url: "https://leotam.github.io/podcast-media/episodes/2025-12-18-ais-blind-spot.mp3"
 audio_duration: 789
 audio_bytes: 9469107
 original_url: "https://amicusai.substack.com/p/ais-blind-spot"
@@ -38,11 +38,11 @@ original_url: "https://amicusai.substack.com/p/ais-blind-spot"
     <span class="podcast-duration">13:09</span>
   </div>
   <audio controls preload="metadata">
-    <source src="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-18-ais-blind-spot.mp3" type="audio/mpeg">
+    <source src="https://leotam.github.io/podcast-media/episodes/2025-12-18-ais-blind-spot.mp3" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
   <div class="podcast-player-footer">
-    <a href="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-18-ais-blind-spot.mp3" download>Download MP3</a>
+    <a href="https://leotam.github.io/podcast-media/episodes/2025-12-18-ais-blind-spot.mp3" download>Download MP3</a>
     <span aria-hidden="true">·</span>
     <a href="/podcast.xml">Subscribe via Podcast RSS</a>
   </div>

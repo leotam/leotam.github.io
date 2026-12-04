@@ -8,7 +8,7 @@ description: "Inside GAIA-2"
 image: "/assets/substack/images/5edd38e6-a92c-4b0e-9fd7-d8f03357-0e55033f2952.png"
 series: paper-reviews
 categories: [paper-reviews]
-audio_url: "https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-21-the-benchmark-that-broke-our-best.mp3"
+audio_url: "https://leotam.github.io/podcast-media/episodes/2025-12-21-the-benchmark-that-broke-our-best.mp3"
 audio_duration: 709
 audio_bytes: 8509891
 original_url: "https://amicusai.substack.com/p/the-benchmark-that-broke-our-best"
@@ -40,11 +40,11 @@ original_url: "https://amicusai.substack.com/p/the-benchmark-that-broke-our-best
     <span class="podcast-duration">11:49</span>
   </div>
   <audio controls preload="metadata">
-    <source src="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-21-the-benchmark-that-broke-our-best.mp3" type="audio/mpeg">
+    <source src="https://leotam.github.io/podcast-media/episodes/2025-12-21-the-benchmark-that-broke-our-best.mp3" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
   <div class="podcast-player-footer">
-    <a href="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-21-the-benchmark-that-broke-our-best.mp3" download>Download MP3</a>
+    <a href="https://leotam.github.io/podcast-media/episodes/2025-12-21-the-benchmark-that-broke-our-best.mp3" download>Download MP3</a>
     <span aria-hidden="true">·</span>
     <a href="/podcast.xml">Subscribe via Podcast RSS</a>
   </div>

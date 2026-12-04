@@ -8,7 +8,7 @@ description: "The Most Mind-Bending Idea in Modern Physics (And Why It Actually 
 image: "/assets/substack/images/13f7b575-f8c0-4169-bd8f-b5e2bc46-3bc2edfb6064.png"
 series: paper-reviews
 categories: [paper-reviews]
-audio_url: "https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-28-the-modern-isaac-newton.mp3"
+audio_url: "https://leotam.github.io/podcast-media/episodes/2025-12-28-the-modern-isaac-newton.mp3"
 audio_duration: 809
 audio_bytes: 9702956
 original_url: "https://amicusai.substack.com/p/the-modern-isaac-newton"
@@ -34,11 +34,11 @@ original_url: "https://amicusai.substack.com/p/the-modern-isaac-newton"
     <span class="podcast-duration">13:29</span>
   </div>
   <audio controls preload="metadata">
-    <source src="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-28-the-modern-isaac-newton.mp3" type="audio/mpeg">
+    <source src="https://leotam.github.io/podcast-media/episodes/2025-12-28-the-modern-isaac-newton.mp3" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
   <div class="podcast-player-footer">
-    <a href="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-28-the-modern-isaac-newton.mp3" download>Download MP3</a>
+    <a href="https://leotam.github.io/podcast-media/episodes/2025-12-28-the-modern-isaac-newton.mp3" download>Download MP3</a>
     <span aria-hidden="true">·</span>
     <a href="/podcast.xml">Subscribe via Podcast RSS</a>
   </div>

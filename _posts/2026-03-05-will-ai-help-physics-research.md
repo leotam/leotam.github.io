@@ -8,7 +8,7 @@ description: "Foundation Models for Science"
 image: "/assets/substack/images/3fb0af71-db39-4f8c-bb58-dc1e87d7-68618c557c3d.png"
 series: paper-reviews
 categories: [paper-reviews]
-audio_url: "https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-03-05-will-ai-help-physics-research.mp3"
+audio_url: "https://leotam.github.io/podcast-media/episodes/2026-03-05-will-ai-help-physics-research.mp3"
 audio_duration: 615
 audio_bytes: 7385790
 original_url: "https://amicusai.substack.com/p/will-ai-help-physics-research"
@@ -46,11 +46,11 @@ original_url: "https://amicusai.substack.com/p/will-ai-help-physics-research"
     <span class="podcast-duration">10:15</span>
   </div>
   <audio controls preload="metadata">
-    <source src="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-03-05-will-ai-help-physics-research.mp3" type="audio/mpeg">
+    <source src="https://leotam.github.io/podcast-media/episodes/2026-03-05-will-ai-help-physics-research.mp3" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
   <div class="podcast-player-footer">
-    <a href="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-03-05-will-ai-help-physics-research.mp3" download>Download MP3</a>
+    <a href="https://leotam.github.io/podcast-media/episodes/2026-03-05-will-ai-help-physics-research.mp3" download>Download MP3</a>
     <span aria-hidden="true">·</span>
     <a href="/podcast.xml">Subscribe via Podcast RSS</a>
   </div>

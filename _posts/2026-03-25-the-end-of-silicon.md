@@ -8,7 +8,7 @@ description: "Training Neural Networks in Light, Glass, and Matter"
 image: "/assets/substack/images/2ae8bd73-0681-48eb-b3e2-55c200ab-482673cf05bf.png"
 series: paper-reviews
 categories: [paper-reviews]
-audio_url: "https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-03-25-the-end-of-silicon.mp3"
+audio_url: "https://leotam.github.io/podcast-media/episodes/2026-03-25-the-end-of-silicon.mp3"
 audio_duration: 1415
 audio_bytes: 28306423
 original_url: "https://amicusai.substack.com/p/the-end-of-silicon"
@@ -46,11 +46,11 @@ original_url: "https://amicusai.substack.com/p/the-end-of-silicon"
     <span class="podcast-duration">23:35</span>
   </div>
   <audio controls preload="metadata">
-    <source src="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-03-25-the-end-of-silicon.mp3" type="audio/mpeg">
+    <source src="https://leotam.github.io/podcast-media/episodes/2026-03-25-the-end-of-silicon.mp3" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
   <div class="podcast-player-footer">
-    <a href="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-03-25-the-end-of-silicon.mp3" download>Download MP3</a>
+    <a href="https://leotam.github.io/podcast-media/episodes/2026-03-25-the-end-of-silicon.mp3" download>Download MP3</a>
     <span aria-hidden="true">·</span>
     <a href="/podcast.xml">Subscribe via Podcast RSS</a>
   </div>

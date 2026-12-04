@@ -8,7 +8,7 @@ description: "The best way to predict the future is to create it. The second bes
 image: "/assets/substack/images/c0f2d4de-ac47-4b53-96b1-e991f776-ef74c4a650df.png"
 series: paper-reviews
 categories: [paper-reviews]
-audio_url: "https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-11-neural-networks-can-be-smarter.mp3"
+audio_url: "https://leotam.github.io/podcast-media/episodes/2025-12-11-neural-networks-can-be-smarter.mp3"
 audio_duration: 864
 audio_bytes: 10372840
 original_url: "https://amicusai.substack.com/p/neural-networks-can-be-smarter"
@@ -46,11 +46,11 @@ original_url: "https://amicusai.substack.com/p/neural-networks-can-be-smarter"
     <span class="podcast-duration">14:24</span>
   </div>
   <audio controls preload="metadata">
-    <source src="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-11-neural-networks-can-be-smarter.mp3" type="audio/mpeg">
+    <source src="https://leotam.github.io/podcast-media/episodes/2025-12-11-neural-networks-can-be-smarter.mp3" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
   <div class="podcast-player-footer">
-    <a href="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-11-neural-networks-can-be-smarter.mp3" download>Download MP3</a>
+    <a href="https://leotam.github.io/podcast-media/episodes/2025-12-11-neural-networks-can-be-smarter.mp3" download>Download MP3</a>
     <span aria-hidden="true">·</span>
     <a href="/podcast.xml">Subscribe via Podcast RSS</a>
   </div>

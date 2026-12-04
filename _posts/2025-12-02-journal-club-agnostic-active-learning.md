@@ -8,7 +8,7 @@ description: "The best way to predict the future is to create it. The second bes
 image: "/assets/substack/images/aa1b8eb1-7a29-49eb-8414-8432f525-57874c7cde51.png"
 series: paper-reviews
 categories: [paper-reviews]
-audio_url: "https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-02-journal-club-agnostic-active-learning.mp3"
+audio_url: "https://leotam.github.io/podcast-media/episodes/2025-12-02-journal-club-agnostic-active-learning.mp3"
 audio_duration: 721
 audio_bytes: 8648131
 original_url: "https://amicusai.substack.com/p/journal-club-agnostic-active-learning"
@@ -38,11 +38,11 @@ original_url: "https://amicusai.substack.com/p/journal-club-agnostic-active-lear
     <span class="podcast-duration">12:01</span>
   </div>
   <audio controls preload="metadata">
-    <source src="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-02-journal-club-agnostic-active-learning.mp3" type="audio/mpeg">
+    <source src="https://leotam.github.io/podcast-media/episodes/2025-12-02-journal-club-agnostic-active-learning.mp3" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
   <div class="podcast-player-footer">
-    <a href="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-02-journal-club-agnostic-active-learning.mp3" download>Download MP3</a>
+    <a href="https://leotam.github.io/podcast-media/episodes/2025-12-02-journal-club-agnostic-active-learning.mp3" download>Download MP3</a>
     <span aria-hidden="true">·</span>
     <a href="/podcast.xml">Subscribe via Podcast RSS</a>
   </div>

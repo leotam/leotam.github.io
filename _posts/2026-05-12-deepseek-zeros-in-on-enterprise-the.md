@@ -7,7 +7,7 @@ description: "In this series, we review NeurIPS, ICLR, AAAI, ICML, and CVPR pape
 image: "/assets/substack/images/e513c76f-dcef-43c5-bac2-ebc45768-afe4898c2739.png"
 series: paper-reviews
 categories: [paper-reviews]
-audio_url: "https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-05-12-deepseek-zeros-in-on-enterprise-the.mp3"
+audio_url: "https://leotam.github.io/podcast-media/episodes/2026-05-12-deepseek-zeros-in-on-enterprise-the.mp3"
 audio_duration: 1494
 audio_bytes: 17929333
 original_url: "https://amicusai.substack.com/p/deepseek-zeros-in-on-enterprise-the"
@@ -47,11 +47,11 @@ original_url: "https://amicusai.substack.com/p/deepseek-zeros-in-on-enterprise-t
     <span class="podcast-duration">24:54</span>
   </div>
   <audio controls preload="metadata">
-    <source src="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-05-12-deepseek-zeros-in-on-enterprise-the.mp3" type="audio/mpeg">
+    <source src="https://leotam.github.io/podcast-media/episodes/2026-05-12-deepseek-zeros-in-on-enterprise-the.mp3" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
   <div class="podcast-player-footer">
-    <a href="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-05-12-deepseek-zeros-in-on-enterprise-the.mp3" download>Download MP3</a>
+    <a href="https://leotam.github.io/podcast-media/episodes/2026-05-12-deepseek-zeros-in-on-enterprise-the.mp3" download>Download MP3</a>
     <span aria-hidden="true">·</span>
     <a href="/podcast.xml">Subscribe via Podcast RSS</a>
   </div>

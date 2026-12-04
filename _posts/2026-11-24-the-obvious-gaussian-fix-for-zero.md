@@ -8,7 +8,7 @@ description: "Gaussian latent dynamics and successor features for zero-shot RL, 
 image: "/assets/substack/images/105b2464-9220-4fa0-8d00-dcb2ad9a-c276b80b9ede.png"
 series: paper-reviews
 categories: [paper-reviews]
-audio_url: "https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-11-24-the-obvious-gaussian-fix-for-zero.mp3"
+audio_url: "https://leotam.github.io/podcast-media/episodes/2026-11-24-the-obvious-gaussian-fix-for-zero.mp3"
 audio_duration: 1224
 audio_bytes: 14693702
 paper_title: "Zero-Shot Control with Gaussian Representations and Test-Time Adjustment"
@@ -40,11 +40,11 @@ original_url: "https://amicusai.substack.com/p/the-obvious-gaussian-fix-for-zero
     <span class="podcast-duration">20:24</span>
   </div>
   <audio controls preload="metadata">
-    <source src="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-11-24-the-obvious-gaussian-fix-for-zero.mp3" type="audio/mpeg">
+    <source src="https://leotam.github.io/podcast-media/episodes/2026-11-24-the-obvious-gaussian-fix-for-zero.mp3" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
   <div class="podcast-player-footer">
-    <a href="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-11-24-the-obvious-gaussian-fix-for-zero.mp3" download>Download MP3</a>
+    <a href="https://leotam.github.io/podcast-media/episodes/2026-11-24-the-obvious-gaussian-fix-for-zero.mp3" download>Download MP3</a>
     <span aria-hidden="true">·</span>
     <a href="/podcast.xml">Subscribe via Podcast RSS</a>
   </div>

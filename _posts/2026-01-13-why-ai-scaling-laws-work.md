@@ -8,7 +8,7 @@ description: "The Geometry of Representation"
 image: "/assets/substack/images/be0b4b85-85b8-409b-82e8-ec9ea2a8-fefc6cc48c6b.png"
 series: paper-reviews
 categories: [paper-reviews]
-audio_url: "https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-01-13-why-ai-scaling-laws-work.mp3"
+audio_url: "https://leotam.github.io/podcast-media/episodes/2026-01-13-why-ai-scaling-laws-work.mp3"
 audio_duration: 866
 audio_bytes: 10394469
 original_url: "https://amicusai.substack.com/p/why-ai-scaling-laws-work"
@@ -36,11 +36,11 @@ original_url: "https://amicusai.substack.com/p/why-ai-scaling-laws-work"
     <span class="podcast-duration">14:26</span>
   </div>
   <audio controls preload="metadata">
-    <source src="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-01-13-why-ai-scaling-laws-work.mp3" type="audio/mpeg">
+    <source src="https://leotam.github.io/podcast-media/episodes/2026-01-13-why-ai-scaling-laws-work.mp3" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
   <div class="podcast-player-footer">
-    <a href="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-01-13-why-ai-scaling-laws-work.mp3" download>Download MP3</a>
+    <a href="https://leotam.github.io/podcast-media/episodes/2026-01-13-why-ai-scaling-laws-work.mp3" download>Download MP3</a>
     <span aria-hidden="true">·</span>
     <a href="/podcast.xml">Subscribe via Podcast RSS</a>
   </div>

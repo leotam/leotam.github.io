@@ -8,7 +8,7 @@ description: "A Research Paper Moves Markets"
 image: "/assets/substack/images/0c4fb6b3-2de6-4e90-8483-59f37f0d-0d9c22e84f4e.png"
 series: paper-reviews
 categories: [paper-reviews]
-audio_url: "https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-04-02-turboquant-a-spicy-openreview-session.mp3"
+audio_url: "https://leotam.github.io/podcast-media/episodes/2026-04-02-turboquant-a-spicy-openreview-session.mp3"
 audio_duration: 1303
 audio_bytes: 15630662
 original_url: "https://amicusai.substack.com/p/turboquant-a-spicy-openreview-session"
@@ -44,11 +44,11 @@ original_url: "https://amicusai.substack.com/p/turboquant-a-spicy-openreview-ses
     <span class="podcast-duration">21:43</span>
   </div>
   <audio controls preload="metadata">
-    <source src="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-04-02-turboquant-a-spicy-openreview-session.mp3" type="audio/mpeg">
+    <source src="https://leotam.github.io/podcast-media/episodes/2026-04-02-turboquant-a-spicy-openreview-session.mp3" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
   <div class="podcast-player-footer">
-    <a href="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-04-02-turboquant-a-spicy-openreview-session.mp3" download>Download MP3</a>
+    <a href="https://leotam.github.io/podcast-media/episodes/2026-04-02-turboquant-a-spicy-openreview-session.mp3" download>Download MP3</a>
     <span aria-hidden="true">·</span>
     <a href="/podcast.xml">Subscribe via Podcast RSS</a>
   </div>

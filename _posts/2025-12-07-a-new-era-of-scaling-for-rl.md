@@ -8,7 +8,7 @@ description: "The best way to predict the future is to create it. The second bes
 image: "/assets/substack/images/1d1f9d87-15bf-4634-b0fc-784c123e-7eb0f52d1826.png"
 series: paper-reviews
 categories: [paper-reviews]
-audio_url: "https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-07-a-new-era-of-scaling-for-rl.mp3"
+audio_url: "https://leotam.github.io/podcast-media/episodes/2025-12-07-a-new-era-of-scaling-for-rl.mp3"
 audio_duration: 697
 audio_bytes: 8361620
 original_url: "https://amicusai.substack.com/p/a-new-era-of-scaling-for-rl"
@@ -36,11 +36,11 @@ original_url: "https://amicusai.substack.com/p/a-new-era-of-scaling-for-rl"
     <span class="podcast-duration">11:37</span>
   </div>
   <audio controls preload="metadata">
-    <source src="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-07-a-new-era-of-scaling-for-rl.mp3" type="audio/mpeg">
+    <source src="https://leotam.github.io/podcast-media/episodes/2025-12-07-a-new-era-of-scaling-for-rl.mp3" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
   <div class="podcast-player-footer">
-    <a href="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-07-a-new-era-of-scaling-for-rl.mp3" download>Download MP3</a>
+    <a href="https://leotam.github.io/podcast-media/episodes/2025-12-07-a-new-era-of-scaling-for-rl.mp3" download>Download MP3</a>
     <span aria-hidden="true">·</span>
     <a href="/podcast.xml">Subscribe via Podcast RSS</a>
   </div>

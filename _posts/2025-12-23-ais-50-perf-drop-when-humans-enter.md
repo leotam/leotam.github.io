@@ -8,7 +8,7 @@ description: "Brilliant Puzzle Solvers, Terrible Teachers"
 image: "/assets/substack/images/852ff70e-2f70-4b7a-88f1-30551c4f-db77325f47db.png"
 series: paper-reviews
 categories: [paper-reviews]
-audio_url: "https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-23-ais-50-perf-drop-when-humans-enter.mp3"
+audio_url: "https://leotam.github.io/podcast-media/episodes/2025-12-23-ais-50-perf-drop-when-humans-enter.mp3"
 audio_duration: 873
 audio_bytes: 10478792
 original_url: "https://amicusai.substack.com/p/ais-50-perf-drop-when-humans-enter"
@@ -44,11 +44,11 @@ original_url: "https://amicusai.substack.com/p/ais-50-perf-drop-when-humans-ente
     <span class="podcast-duration">14:33</span>
   </div>
   <audio controls preload="metadata">
-    <source src="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-23-ais-50-perf-drop-when-humans-enter.mp3" type="audio/mpeg">
+    <source src="https://leotam.github.io/podcast-media/episodes/2025-12-23-ais-50-perf-drop-when-humans-enter.mp3" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
   <div class="podcast-player-footer">
-    <a href="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2025-12-23-ais-50-perf-drop-when-humans-enter.mp3" download>Download MP3</a>
+    <a href="https://leotam.github.io/podcast-media/episodes/2025-12-23-ais-50-perf-drop-when-humans-enter.mp3" download>Download MP3</a>
     <span aria-hidden="true">·</span>
     <a href="/podcast.xml">Subscribe via Podcast RSS</a>
   </div>

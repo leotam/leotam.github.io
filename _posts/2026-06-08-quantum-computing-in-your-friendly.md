@@ -6,7 +6,7 @@ permalink: /p/quantum-computing-in-your-friendly/
 description: "In this series, we review scientific papers in an approachable way."
 series: paper-reviews
 categories: [paper-reviews]
-audio_url: "https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-06-08-quantum-computing-in-your-friendly.mp3"
+audio_url: "https://leotam.github.io/podcast-media/episodes/2026-06-08-quantum-computing-in-your-friendly.mp3"
 audio_duration: 1152
 audio_bytes: 13827272
 original_url: "https://amicusai.substack.com/p/quantum-computing-in-your-friendly"
@@ -32,11 +32,11 @@ original_url: "https://amicusai.substack.com/p/quantum-computing-in-your-friendl
     <span class="podcast-duration">19:12</span>
   </div>
   <audio controls preload="metadata">
-    <source src="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-06-08-quantum-computing-in-your-friendly.mp3" type="audio/mpeg">
+    <source src="https://leotam.github.io/podcast-media/episodes/2026-06-08-quantum-computing-in-your-friendly.mp3" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
   <div class="podcast-player-footer">
-    <a href="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-06-08-quantum-computing-in-your-friendly.mp3" download>Download MP3</a>
+    <a href="https://leotam.github.io/podcast-media/episodes/2026-06-08-quantum-computing-in-your-friendly.mp3" download>Download MP3</a>
     <span aria-hidden="true">·</span>
     <a href="/podcast.xml">Subscribe via Podcast RSS</a>
   </div>

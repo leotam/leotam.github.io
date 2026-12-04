@@ -7,7 +7,7 @@ permalink: /p/context-language-models-ai-cant-tell/
 description: "Context Language Models let a model edit its own context like a file. A former NVIDIA research scientist on what is new, what isn't, and the proprioception gap."
 series: paper-reviews
 categories: [paper-reviews]
-audio_url: "https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-11-23-context-language-models-ai-cant-tell.mp3"
+audio_url: "https://leotam.github.io/podcast-media/episodes/2026-11-23-context-language-models-ai-cant-tell.mp3"
 audio_duration: 1281
 audio_bytes: 15373930
 paper_title: "Context Language Models"
@@ -45,11 +45,11 @@ original_url: "https://amicusai.substack.com/p/context-language-models-ai-cant-t
     <span class="podcast-duration">21:21</span>
   </div>
   <audio controls preload="metadata">
-    <source src="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-11-23-context-language-models-ai-cant-tell.mp3" type="audio/mpeg">
+    <source src="https://leotam.github.io/podcast-media/episodes/2026-11-23-context-language-models-ai-cant-tell.mp3" type="audio/mpeg">
     Your browser does not support audio playback.
   </audio>
   <div class="podcast-player-footer">
-    <a href="https://github.com/leotam/leotam.github.io/releases/download/media-v1/2026-11-23-context-language-models-ai-cant-tell.mp3" download>Download MP3</a>
+    <a href="https://leotam.github.io/podcast-media/episodes/2026-11-23-context-language-models-ai-cant-tell.mp3" download>Download MP3</a>
     <span aria-hidden="true">·</span>
     <a href="/podcast.xml">Subscribe via Podcast RSS</a>
   </div>
