@@ -31,7 +31,13 @@ default_og_image: "/assets/amicus-logo-square.png"
 #   - Buttondown:       https://buttondown.com/api/emails/embed-subscribe/YOUR_USERNAME (email_field: email)
 #   - Beehiiv:          https://embeds.beehiiv.com/YOUR_EMBED_ID (or custom action URL; email_field: email)
 newsletter:
-  provider: "kit"
+  provider: "beehiiv"
+  # Beehiiv embed: subscribe_form_builder 91f15f45-a43f-4d14-b730-5590f7793b3d
+  # (publication "Amicus AI Research", pub_ecc59db5-41c6-4b60-b155-d52f0c784503,
+  #  free plan <= 2,500 subscribers; embed script renders + submits the form)
+  beehiiv_form_id: "91f15f45-a43f-4d14-b730-5590f7793b3d"
+  # Native-form providers (Kit / Buttondown / Beehiiv legacy): set form_action to activate
+  # a plain HTML POST instead of the beehiiv embed script.
   form_action: ""
   email_field: "email_address"
   heading: "Get new AI paper reviews & essays directly"

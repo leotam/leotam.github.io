@@ -4,7 +4,17 @@
     <h2 class="subscribe-heading">{{ site.newsletter.heading | default: "Get new posts directly" }}</h2>
     <p class="subscribe-copy">{{ site.newsletter.subcopy }}</p>
 
-    {% if site.newsletter.form_action and site.newsletter.form_action != "" %}
+    {% if site.newsletter.provider == "beehiiv" and site.newsletter.beehiiv_form_id %}
+      <div class="beehiiv-form" data-beehiiv-form-container>
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="{{ site.newsletter.beehiiv_form_id }}"></script>
+      </div>
+      <div class="subscribe-alt-links">
+        <span>Or follow natively:</span>
+        <a href="{{ '/feed.xml' | relative_url }}">RSS Feed</a>
+        <span aria-hidden="true">·</span>
+        <a href="{{ '/podcast.xml' | relative_url }}">Podcast RSS</a>
+      </div>
+    {% elsif site.newsletter.form_action and site.newsletter.form_action != "" %}
       <form class="subscribe-form" action="{{ site.newsletter.form_action }}" method="post" target="_blank" rel="noopener noreferrer">
         <label class="sr-only" for="sub-email-{{ include.id | default: 'main' }}">Email address</label>
         <input

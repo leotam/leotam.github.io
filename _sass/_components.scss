@@ -340,6 +340,17 @@
   gap: 0.6rem;
 }
 
+.beehiiv-form {
+  margin-bottom: 0.4rem;
+}
+
+.beehiiv-form iframe,
+.beehiiv-form form {
+  width: 100%;
+  max-width: 460px;
+}
+
+
 .subscribe-input {
   flex: 1 1 240px;
   font-family: inherit;
